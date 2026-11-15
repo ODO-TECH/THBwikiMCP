@@ -1,0 +1,32 @@
+{
+  "name": "thbwiki-mcp",
+  "version": "0.1.0",
+  "description": "Stdio MCP server for THBWiki (thwiki.cc, Chinese Touhou Project wiki: canon / doujin albums / circles / games / memes). Text-first, rate-limited, disk-cached, cross-platform (Node >= 18, incl. Android Termux).",
+  "type": "module",
+  "license": "MIT",
+  "author": "ODO-TECH",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ODO-TECH/THBwikiMCP.git"
+  },
+  "bin": {
+    "thbwiki-mcp": "bin/thbwiki-mcp.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node bin/thbwiki-mcp.js",
+    "test": "node test/smoke.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  }
+}
