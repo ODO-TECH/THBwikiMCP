@@ -1,5 +1,9 @@
 # THBwikiMCP
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+[![declauded](https://raw.githubusercontent.com/delip/declauded/main/declauded.svg)](https://github.com/delip/declauded)
+
+
 ```
 网上说说得了，现实里谁不想让自己费尽心思部属的agent能唱一首⑨的完美算术教室呢(ᗜˬᗜ)
 ```
@@ -32,5 +36,5 @@ THBWiki 读接口匿名开放、无明显硬限流，但请低频引用、勿并
 
 ## 许可
 
-- 代码：MIT © ODO-TECH。
+- 代码：MITNC-1.0 (MIT + NO CLAUDE) © ODO-TECH。
 - THBWiki 内容：CC BY-NC-SA 3.0（版权归原作者所有），仅限非商业参考/摘要，须署名＋来源链接，不得全文转载。工具只做按需检索，不做全文镜像。
